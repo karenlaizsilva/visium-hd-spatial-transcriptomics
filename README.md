@@ -134,3 +134,4 @@ The validated architecture was applied to an ultra-high resolution ($2\ \mu\text
   * *MBA in Data Science and Analytics* (USP/ESALQ)
   * [LinkedIn](https://www.linkedin.com/in/karenlaizsilva) | [GitHub](https://github.com/karenlaizsilva)
 * **Advisor:** Prof. Dr. Gian Carlo Decarli (USP/ESALQ)
+* **Academic Context:** Developed as the Capstone Project for the MBA in Data Science and Analytics, University of São Paulo (USP/ESALQ). Code and analytical architecture are publicly available for reproducibility, while proprietary/unpublished clinical case study data are restricted.
