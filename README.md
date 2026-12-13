@@ -8,7 +8,7 @@
 
 An end-to-end Big Data & Machine Learning analytics pipeline designed to ingest, process, integrate, cluster, and statistically validate massive-scale spatial transcriptomics matrices (**Visium HD at sub-cellular 2 µm resolution**). 
 
-Developed as the Capstone Project for the **MBA in Data Science and Analytics at the University of São Paulo (USP/ESALQ)**, this project demonstrates scalable data engineering and unsupervised graph-based clustering applied to complex biological spaces, benchmarking against peer-reviewed clinical cohorts (Nature Genetics CRC dataset) and isolating pathological anomalies in clinical case studies.
+Developed as the Capstone Project for the **MBA in Data Science and Analytics at Universidade de São Paulo (USP/ESALQ)**, this project demonstrates scalable data engineering and unsupervised graph-based clustering applied to complex biological spaces, benchmarking against peer-reviewed clinical cohorts (Nature Genetics CRC dataset) and isolating pathological anomalies in clinical case studies.
 
 ---
 
